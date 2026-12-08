@@ -1,9 +1,5 @@
 # Desktop Pet "Sunshine"
-
-Pet animato sempre in primo piano sul monitor secondario. Parla solo a
-voce (ascolto continuo, niente finestre di chat), riconosce automaticamente
-le persone e i gatti di casa via webcam senza bisogno di un enrollment
-manuale, e mantiene una memoria separata per ciascuna identità.
+Assistente desktop con AI locale in Python: classificatore dell'umore in PyTorch, riconoscimento facciale e sintesi vocale, tutto offline.
 
 ## Setup
 
